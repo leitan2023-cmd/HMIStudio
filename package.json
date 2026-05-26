@@ -1,0 +1,13 @@
+{
+  "name": "com.hmi.workspace",
+  "displayName": "HMI Studio",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "面向智能座舱 HMI 团队的端到端可视化协作工具链：Figma 导入、车模与命名标准化、场景搭建与预览、工程导出。",
+  "author": {
+    "name": "HMI Studio Team"
+  },
+  "dependencies": {
+    "com.unity.modules.uielements": "1.0.0"
+  }
+}
